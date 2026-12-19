@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>M VARSHINI — Profile Card</title>
+  <style>
+    :root{color-scheme:light;--bg:#f6eaff;--card:#fffaff;--text:#30213e;--muted:#776785;--line:#ead9f5;--accent:#9c5bc7;--accent-strong:#7a3ca8;--soft:#f8efff;--shadow:0 24px 70px #7830a322}
+    [data-theme="dark"]{color-scheme:dark;--bg:#150d25;--card:#211331;--text:#fff1ff;--muted:#d3b8de;--line:#633b70;--accent:#e276c5;--accent-strong:#f39bd6;--soft:#301a40;--shadow:0 24px 75px #06020ccc,0 0 32px #b342e52a}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:32px 18px;display:grid;place-items:center;background:radial-gradient(ellipse at 15% 8%,#e9bbf4 0,transparent 44%),radial-gradient(ellipse at 90% 90%,#f8c9e2 0,transparent 46%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .45s,color .35s}
+    [data-theme="dark"] body{background:radial-gradient(ellipse at 12% 8%,#52216d 0,transparent 45%),radial-gradient(ellipse at 90% 90%,#641e51 0,transparent 48%),var(--bg)}
+    button,a,textarea{font:inherit}button{cursor:pointer}.topbar{position:fixed;right:clamp(16px,4vw,48px);top:22px;display:flex;gap:9px;z-index:2}.icon-button,.butterfly-toggle{border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);padding:9px 14px;box-shadow:0 4px 14px #00000008;transition:transform .2s,border-color .2s,background .2s}.icon-button:hover,.butterfly-toggle:hover{transform:translateY(-2px);border-color:var(--accent)}.icon-button{width:42px;height:42px;padding:0;display:grid;place-items:center;font-size:18px}
+    .card{width:min(100%,600px);margin:42px auto 18px;padding:clamp(26px,6vw,54px);border:1px solid var(--line);border-radius:26px;background:var(--card);box-shadow:var(--shadow)}.intro{text-align:center}.avatar{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--accent-strong);font-size:27px;font-weight:700;letter-spacing:.04em;border:1px solid var(--line)}h1{font-size:clamp(29px,6vw,38px);letter-spacing:-.04em;line-height:1.15;margin:0 0 7px}.role{margin:0;color:var(--muted);font-size:16px}.socials{display:flex;justify-content:center;gap:10px;margin:24px 0 27px}.social-link{width:43px;height:43px;display:grid;place-items:center;border:1px solid var(--line);border-radius:13px;color:var(--muted);background:var(--card);transition:transform .2s,color .2s,border-color .2s,background .2s}.social-link:hover{transform:translateY(-3px);color:var(--accent-strong);border-color:var(--accent);background:var(--soft)}.social-link svg{width:19px;height:19px;fill:currentColor}.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:0 0 29px}.skill{padding:6px 13px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--soft);font-size:13px}.primary{width:100%;border:0;border-radius:12px;padding:12px 18px;background:var(--accent);color:white;font-weight:650;transition:transform .2s,background .2s,box-shadow .2s}.primary:hover{transform:translateY(-2px);background:var(--accent-strong);box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 25%,transparent)}[data-theme="dark"] .primary{color:#182017}.section{margin-top:31px;padding-top:27px;border-top:1px solid var(--line)}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}h2{font-size:17px;letter-spacing:-.02em;margin:0}.hint{font-size:12px;color:var(--muted)}.message-wrap{position:relative}textarea{display:block;width:100%;min-height:124px;resize:vertical;border:1px solid var(--line);border-radius:13px;padding:14px 15px;background:var(--bg);color:var(--text);outline:none;line-height:1.55;transition:border .2s,box-shadow .2s}textarea::placeholder{color:var(--muted)}textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}.message-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:11px}.mic-control{display:flex;align-items:center;gap:8px}.mic-button{width:39px;height:39px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--text);transition:all .2s}.mic-button:hover{border-color:var(--accent);color:var(--accent-strong);transform:translateY(-1px)}.mic-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.mic-button[aria-pressed="true"]{background:#fff0f0;border-color:#e9a2a2;color:#bf4141}.listening{display:none;align-items:center;gap:7px;font-size:12px;color:#bf4141}.listening.active{display:flex}.dot{width:8px;height:8px;border-radius:50%;background:#d94d4d;animation:pulse 1.1s infinite}@keyframes pulse{50%{opacity:.35;box-shadow:0 0 0 5px #d94d4d24}}.status{min-height:19px;margin:8px 0 0;color:var(--muted);font-size:12px}.send{margin-top:11px}.butterfly-toggle{position:fixed;left:clamp(16px,4vw,48px);top:22px;font-size:12px;font-weight:600}.butterfly{position:fixed;left:0;top:0;width:40px;height:40px;z-index:5;pointer-events:none;opacity:.92;will-change:transform;filter:drop-shadow(0 3px 5px #8c641844);transform:translate(-100px,-100px);transition:opacity .2s}.butterfly.off{opacity:0}.wing{transform-box:fill-box;transform-origin:center;animation:flap .55s ease-in-out infinite alternate}.wing.right{animation-delay:.12s}@keyframes flap{to{transform:scaleX(.5) rotate(8deg)}}.footer{text-align:center;color:var(--muted);font-size:12px;margin:0 12px 8px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:480px){body{padding:72px 14px 24px}.topbar{top:14px;right:14px}.butterfly-toggle{top:14px;left:14px}.card{margin:8px auto 14px;border-radius:21px}.socials{gap:8px}.message-tools{align-items:flex-start}.hint{max-width:145px;text-align:right}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    [data-theme="dark"] .card{border-color:#d56bea99;box-shadow:var(--shadow),0 0 17px #e45de82a}
+    [data-theme="dark"] h1,[data-theme="dark"] .role,[data-theme="dark"] .skill,[data-theme="dark"] .social-link,[data-theme="dark"] .icon-button,[data-theme="dark"] .butterfly-toggle,[data-theme="dark"] .mic-button{ text-shadow:0 0 10px #ee83e755,0 0 18px #ffc86624 }
+    [data-theme="dark"] .social-link,[data-theme="dark"] .icon-button,[data-theme="dark"] .butterfly-toggle,[data-theme="dark"] .mic-button,[data-theme="dark"] .skill{box-shadow:0 0 12px #d15de344,inset 0 0 8px #ffc86612}
+    [data-theme="dark"] .primary{box-shadow:0 0 18px #e366c855;color:#fff7ff}
+    [data-theme="dark"] .butterfly{filter:drop-shadow(0 0 8px #ffd44f) drop-shadow(0 0 18px #ffb92e);}
+    .skill-groups{display:grid;grid-template-columns:1fr;gap:9px;margin:0 auto 29px;text-align:left}
+    .skill-group{position:relative;min-width:0}
+    .skill-group summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;cursor:pointer;color:var(--text);font-size:13px;font-weight:650;border:1px solid var(--line);border-radius:13px;background:var(--soft);transition:transform .2s,border-color .2s,box-shadow .2s,background .2s}
+    .skill-group summary::-webkit-details-marker{display:none}
+    .skill-group summary::after{content:'+';color:var(--accent-strong);font-size:15px;line-height:1;transition:transform .2s}
+    .skill-group[open] summary{border-color:var(--accent);background:var(--card)}
+    .skill-group[open] summary::after{content:'−'}
+    .skill-group summary:hover{transform:translateY(-2px);border-color:var(--accent)}
+    .skill-group summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .skill-list{display:none;position:static;width:100%;flex-wrap:wrap;gap:7px;padding:12px 4px 3px;border:0;border-radius:0;background:transparent;animation:reveal .2s ease-out}
+    .skill-group[open] .skill-list{display:flex}
+    .skill-list .skill{color:var(--muted);background:var(--card)}
+    @keyframes reveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+    [data-theme="dark"] .skill-group{box-shadow:0 0 12px #d15de322,inset 0 0 8px #ffc8660c}
+    [data-theme="dark"] .skill-group[open]{box-shadow:0 0 16px #d15de344,inset 0 0 10px #ffc86612}
+    [data-theme="dark"] .skill-group summary,[data-theme="dark"] .skill-list{text-shadow:0 0 9px #ee83e744,0 0 14px #ffc8661c}
+    [data-theme="dark"] .skill-group summary{box-shadow:0 0 10px #d15de322}
+    [data-theme="dark"] .skill-list{box-shadow:0 0 18px #d15de344,0 0 28px #ffc86618}
+  </style>
+</head>
+<body>
+  <div class="topbar"><button class="icon-button" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">☾</button></div>
+  <button class="butterfly-toggle" id="butterflyToggle" type="button" aria-label="Turn butterfly off" aria-pressed="true">Butterfly: On</button>
+  <svg class="butterfly" id="butterfly" viewBox="0 0 48 48" aria-hidden="true"><g fill="#e9b83f" stroke="#b78320" stroke-width="1"><path class="wing left" d="M22 22C15 8 4 9 6 20c1 6 8 9 15 7Z"/><path class="wing right" d="M26 22C33 8 44 9 42 20c-1 6-8 9-15 7Z"/><path class="wing left" d="M22 26C13 24 8 30 13 36c3 4 8 2 11-7Z"/><path class="wing right" d="M26 26c9-2 14 4 9 10-3 4-8 2-11-7Z"/></g><path d="M24 18v15M24 19l-4-5m4 5 4-5" fill="none" stroke="#6c4b16" stroke-width="2" stroke-linecap="round"/></svg>
+  <main class="card">
+    <header class="intro"><div class="avatar" aria-hidden="true">MV</div><h1>M Varshini</h1><p class="role">AI/ML &amp; Data Science Graduate</p>
+      <nav class="socials" aria-label="Social links">
+        <a class="social-link" href="https://www.linkedin.com/in/varshini-m-657073275/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile in a new tab" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.4 9.5H7v11H3.4v-11Zm5.8 0h3.5V11h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.4v6h-3.6v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.2v-11Z"/></svg></a>
+        <a class="social-link" href="https://github.com/Varshi040104" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile in a new tab" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.8 2.3 4.1 1.6.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C18 5.1 19 5.4 19 5.4c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2v2.5c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
+        <a class="social-link" href="mailto:mahadhasyamvarshini@gmail.com" aria-label="Send email to Varshini" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 8L3 7v10h18V7l-9 6Zm0-2 8-4H4l8 4Z"/></svg></a>
+        <a class="social-link" href="https://x.com/63pVarshi0401" target="_blank" rel="noopener noreferrer" aria-label="Open X profile in a new tab" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 13.9 4.8 22H1.6l7.3-8.4L.8 2h6.5l4.5 7.5L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg></a>
+      </nav>
+    </header>
+    <section class="skill-groups" aria-label="Skills by category">
+        <details class="skill-group"><summary>Programming Languages</summary><div class="skill-list"><span class="skill">Python</span><span class="skill">Java</span><span class="skill">JavaScript</span><span class="skill">Node.js</span><span class="skill">SQL</span><span class="skill">C (basic)</span><span class="skill">Go (basic)</span><span class="skill">R (basic)</span></div></details>
+        <details class="skill-group"><summary>Software Development Principles and SDLC</summary><div class="skill-list"><span class="skill">Object Oriented Programming</span><span class="skill">Data Structures</span><span class="skill">SOLID Principles</span><span class="skill">Debugging</span><span class="skill">Code Quality</span><span class="skill">Software Development Life Cycle (SDLC)</span><span class="skill">Agile and Scrum</span><span class="skill">Workflow Automation</span></div></details>
+        <details class="skill-group"><summary>Version Control and Tools</summary><div class="skill-list"><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">Linux and Unix</span><span class="skill">Postman</span><span class="skill">JSON</span></div></details>
+        <details class="skill-group"><summary>APIs and Backend Development</summary><div class="skill-list"><span class="skill">REST APIs</span><span class="skill">API Integration</span><span class="skill">Node.js</span><span class="skill">Flask</span><span class="skill">Streamlit</span><span class="skill">Postman</span><span class="skill">LLM API Integration</span></div></details>
+        <details class="skill-group"><summary>Databases</summary><div class="skill-list"><span class="skill">SQL</span><span class="skill">MongoDB</span></div></details>
+        <details class="skill-group"><summary>Cloud and DevOps</summary><div class="skill-list"><span class="skill">AWS (EC2, S3)</span><span class="skill">Streamlit Cloud Deployment</span><span class="skill">High Performance Computing (HPC)</span><span class="skill">Docker (basics)</span><span class="skill">CI/CD (learning)</span></div></details>
+        <details class="skill-group"><summary>Testing and Quality Assurance</summary><div class="skill-list"><span class="skill">Unit Testing (PyTest)</span><span class="skill">Manual Testing</span><span class="skill">Functional Testing</span><span class="skill">UI Testing</span><span class="skill">Regression Testing</span><span class="skill">API Testing (Postman)</span><span class="skill">UI Automation (Selenium, Playwright)</span></div></details>
+        <details class="skill-group"><summary>Generative AI and LLMEngineering</summary><div class="skill-list"><span class="skill">Prompt Engineering</span><span class="skill">Generative AI</span><span class="skill">Retrieval Augmented Generation (RAG)</span><span class="skill">LangChain</span><span class="skill">LangGraph</span><span class="skill">Ollama</span><span class="skill">FAISS</span><span class="skill">Sentence Transformers</span><span class="skill">Hugging Face</span></div></details>
+        <details class="skill-group"><summary>LLMAPIs</summary><div class="skill-list"><span class="skill">Claude</span><span class="skill">OpenAI</span><span class="skill">Gemini</span><span class="skill">Perplexity</span></div></details>
+        <details class="skill-group"><summary>AI Coding Agents and Builders</summary><div class="skill-list"><span class="skill">Claude Code</span><span class="skill">Codex</span><span class="skill">Cursor AI</span><span class="skill">Windsurf</span><span class="skill">Antigravity CLI</span><span class="skill">Lovable</span></div></details>
+        <details class="skill-group"><summary>Machine Learning and Deep Learning</summary><div class="skill-list"><span class="skill">TensorFlow</span><span class="skill">PyTorch</span><span class="skill">Keras</span><span class="skill">scikit-learn</span><span class="skill">Model Training and Evaluation</span><span class="skill">Computer Vision (YOLOv8, OpenCV, MediaPipe)</span><span class="skill">NLP</span><span class="skill">Resampling for Class Imbalance</span></div></details>
+        <details class="skill-group"><summary>Data Analytics and Visualization</summary><div class="skill-list"><span class="skill">NumPy</span><span class="skill">Pandas</span><span class="skill">Matplotlib</span><span class="skill">Seaborn</span><span class="skill">Plotly</span><span class="skill">Streamlit</span><span class="skill">Power BI</span><span class="skill">Tableau</span><span class="skill">EDA</span><span class="skill">Feature Engineering</span><span class="skill">Statistical Analysis</span></div></details>
+        <details class="skill-group"><summary>Soft Skills</summary><div class="skill-list"><span class="skill">Team Collaboration</span><span class="skill">Cross Functional Communication</span><span class="skill">Technical Documentation</span><span class="skill">Analytical Thinking</span><span class="skill">Attention to Detail</span><span class="skill">Initiative</span><span class="skill">Adaptability in Fast Paced Environments</span></div></details>
+    </section>
+    <header class="intro"><button class="primary" id="saveContact" type="button" aria-label="Save contact as a vCard file">Save Contact</button></header>
+    <section class="section" aria-labelledby="messageTitle"><div class="section-heading"><h2 id="messageTitle">Send a Formal Message</h2></div>
+      <label class="sr-only" for="message">Your message</label><textarea id="message" placeholder="Write your message here..."></textarea>
+      <div class="message-tools"><div class="mic-control"><button class="mic-button" id="micButton" type="button" aria-label="Start voice input" aria-pressed="false" title="Speak your message"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5m-4 0h8"/></svg></button><span class="listening" id="listening"><span class="dot"></span>Listening…</span></div></div>
+      <p class="status" id="status" role="status" aria-live="polite"></p><button class="primary send" id="sendMessage" type="button" aria-label="Open a pre-filled Gmail message">Send via Gmail</button>
+    </section>
+  </main>
+  <p class="footer">A little space to say hello.</p>
+  <script>
+    // Update these sample details to personalize the card and downloaded contact.
+    const profile = { name: 'M Varshini', role: 'AI/ML & Data Science Graduate', email: 'mahadhasyamvarshini@gmail.com' };
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const dark = root.dataset.theme !== 'dark';
+      root.dataset.theme = dark ? 'dark' : 'light';
+      themeToggle.textContent = dark ? '☀' : '☾';
+      themeToggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
+    });
+    document.getElementById('saveContact').addEventListener('click', () => {
+      const escapeVCard = value => String(value).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+      const parts = profile.name.trim().split(/\s+/);
+      const last = parts.length > 1 ? parts.pop() : '';
+      const first = parts.join(' ');
+      const vcard = ['BEGIN:VCARD','VERSION:3.0',`N:${escapeVCard(last)};${escapeVCard(first)};;;`,`FN:${escapeVCard(profile.name)}`,`TITLE:${escapeVCard(profile.role)}`,`EMAIL;TYPE=INTERNET:${profile.email}`,'END:VCARD'].join('\r\n') + '\r\n';
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob); const link = document.createElement('a');
+      link.href = url; link.download = 'contact.vcf'; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+    });
+    const message = document.getElementById('message'), status = document.getElementById('status');
+    document.getElementById('sendMessage').addEventListener('click', () => {
+      const body = message.value.trim();
+      if (!body) { status.textContent = 'Please write a message before opening Gmail.'; message.focus(); return; }
+      status.textContent = '';
+      const params = new URLSearchParams({ subject: 'Message from Your Profile Card', body });
+      window.location.href = `mailto:${profile.email}?${params.toString()}`;
+    });
+    const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const mic = document.getElementById('micButton'), listening = document.getElementById('listening');
+    let recognition, listeningNow = false, finalTranscript = '';
+    if (!Recognition) { mic.disabled = true; mic.title = 'Voice input is not supported in this browser'; mic.setAttribute('aria-label','Voice input is not supported in this browser'); status.textContent = 'Voice input is not supported in this browser. You can type your message instead.'; mic.style.opacity = '.55'; }
+    else {
+      recognition = new Recognition(); recognition.continuous = true; recognition.interimResults = true; recognition.lang = navigator.language || 'en-US';
+      recognition.onstart = () => { listeningNow = true; finalTranscript = message.value ? message.value.trimEnd() + ' ' : ''; listening.classList.add('active'); mic.setAttribute('aria-pressed','true'); mic.setAttribute('aria-label','Stop voice input'); status.textContent = 'Speak now. Your words will appear here.'; };
+      recognition.onresult = event => { let interim = ''; for (let i=event.resultIndex;i<event.results.length;i++) { const text=event.results[i][0].transcript; if(event.results[i].isFinal) finalTranscript += text + ' '; else interim += text; } message.value = (finalTranscript + interim).trimStart(); };
+      recognition.onerror = event => { status.textContent = event.error === 'not-allowed' ? 'Microphone access was blocked. Check your browser permissions.' : 'Voice input stopped. You can continue typing.'; };
+      recognition.onend = () => { listeningNow = false; listening.classList.remove('active'); mic.setAttribute('aria-pressed','false'); mic.setAttribute('aria-label','Start voice input'); if(status.textContent.startsWith('Speak now')) status.textContent = 'Voice input ended. You can edit your message.'; };
+      mic.addEventListener('click', () => { if (listeningNow) recognition.stop(); else { status.textContent=''; try { recognition.start(); } catch { status.textContent='Voice input is already starting. Please try again in a moment.'; } } });
+    }
+    const butterfly = document.getElementById('butterfly'), butterflyToggle = document.getElementById('butterflyToggle');
+    let targetX = -100, targetY = -100, x = targetX, y = targetY, lastX = x, lastY = y, angle = 0, enabled = true;
+    function pointTo(px,py){targetX=px+14;targetY=py+14;}
+    window.addEventListener('pointermove', e => { pointTo(e.clientX,e.clientY); }, {passive:true});
+    window.addEventListener('pointerdown', e => { if(e.pointerType!=='mouse') pointTo(e.clientX,e.clientY); }, {passive:true});
+    function animate(){x+=(targetX-x)*.13;y+=(targetY-y)*.13;const dx=x-lastX,dy=y-lastY;if(Math.abs(dx)+Math.abs(dy)>.25)angle=Math.atan2(dy,dx)*180/Math.PI;butterfly.style.transform=`translate(${x}px,${y}px) rotate(${angle}deg)`;lastX=x;lastY=y;requestAnimationFrame(animate)} animate();
+    butterflyToggle.addEventListener('click',()=>{enabled=!enabled;butterfly.classList.toggle('off',!enabled);butterflyToggle.textContent=`Butterfly: ${enabled?'On':'Off'}`;butterflyToggle.setAttribute('aria-pressed',String(enabled));butterflyToggle.setAttribute('aria-label',`Turn butterfly ${enabled?'off':'on'}`)});
+  </script>
+</body>
+</html>
